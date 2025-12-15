@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-bottom: 60px; /* footer ke liye */
+}
+
+/* Top navbar */
+.top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #51984b;
+    padding: 10px 30px;
+    height: 80px;
+}
+
+.top-nav .logo img {
+    width: 120px;
+    height: 80px;
+}
+span{
+    height: 30px;
+}
+#arrow{
+    height: 90px;
+}
+
+.top-nav .text {
+    font-size: 22px;
+    color: white;
+    flex: 1;
+    text-align: center;
+    font-size: 30px;
+    position: relative;
+    right: 220px;
+    top: 13px;
+}
+
+.top-right {
+    list-style: none;
+}
+
+.top-right li {
+    position: relative;
+}
+
+.top-right li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    padding: 8px 12px;
+    display: block;
+}
+
+.top-right li a:hover {
+    color: #000000;
+}
+
+/* Bottom navbar: menus */
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #4CAF50;
+    padding: 10px 30px;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 8px 12px;
+    display: block;
+}
+
+.nav-links li a:hover {
+    color: #000000;
+}
+
+/* Dropdown menus */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #51984b;
+   
+    min-width: 110px;
+    border-radius: 5px;
+    z-index: 100;
+}
+.dropdown{
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.dropdown a:hover{
+    color: white;
+}
+
+.dropdown-menu li a {
+    padding: 10px;
+    color: white;
+    
+}
+.dropdown-menu li  {
+    text-decoration: none;
+    list-style-type: none;
+    
+}
+
+.dropdown-menu li:hover {
+    background-color: #79d970;
+    color: black;
+}
+
+.nav-links li:hover .dropdown-menu,
+.top-right li:hover .dropdown-menu {
+    display: block;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+a{
+    text-decoration: none;
+}
